@@ -98,6 +98,4 @@ This project builds a **demand forecasting model** using a supervised machine le
 
 This project demonstrates how non-parametric ML models like LightGBM can be applied to time series forecasting, especially in retail demand prediction where seasonality and store-item interactions play a critical role.
 
----
 
-Do you also want me to prepare a **short one-line GitHub description** for this project (like the tagline under the repo title)?
